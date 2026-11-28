@@ -72,6 +72,7 @@ function oxlintConfigBase(options?: OxlintConfigBaseOptions): OxlintConfig {
       "capitalized-comments": "off",
       eqeqeq: "error",
       "func-style": ["error", "declaration"],
+      "import/consistent-type-specifier-style": ["error", "prefer-top-level"],
       "import/no-named-as-default": "off",
       "import/no-namespace": "error",
       "import/no-unassigned-import": "off",
