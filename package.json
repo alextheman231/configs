@@ -1,6 +1,6 @@
 {
   "name": "@alextheman/configs",
-  "version": "1.5.3",
+  "version": "1.5.4",
   "description": "",
   "main": "index.js",
   "repository": {
@@ -78,4 +78,3 @@
     "@alextheman/utility": "5.32.2"
   }
 }
-
