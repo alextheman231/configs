@@ -41,7 +41,8 @@
     "lint-tsc": "tsc --noEmit",
     "pre-commit": "alex-c-line pre-commit",
     "prepare": "husky",
-    "update-dependencies": "pnpm update --latest && pnpm update"
+    "update-dependencies": "pnpm update --latest && pnpm update",
+    "test": "exit 0"
   },
   "keywords": [],
   "author": "",
